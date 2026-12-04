@@ -542,7 +542,7 @@ class ApplicationModal(discord.ui.Modal, title="نموذج التقديم على
         self.is_appeal = is_appeal
         self.appeal_reason = appeal_reason
 
-    q_name = discord.ui.TextInput(label="الاسم / اللقب", placeholder="مثال: سعد السبيعي", max_length=40, required=True)
+    q_name = discord.ui.TextInput(label="الاسم / اللقب", placeholder="مثال:  ", max_length=40, required=True)
     q_age = discord.ui.TextInput(label="العمر", placeholder="مثال: 18", max_length=5, required=True)
     q_hours = discord.ui.TextInput(label="ساعات تواجدك اليومية", placeholder="مثال: 4 إلى 6 ساعات يومياً", max_length=50, required=True)
     q_exp = discord.ui.TextInput(
