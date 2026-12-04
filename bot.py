@@ -1363,7 +1363,7 @@ class FinalApprovalModal(discord.ui.Modal, title="تأكيد بيانات الل
         self.review_msg = review_msg
 
     ingame_id = discord.ui.TextInput(label="آيدي الشخص في اللعبة (In-Game ID)", placeholder="مثال: 4821", max_length=30, required=True)
-    ingame_name = discord.ui.TextInput(label="اسمه في اللعبة (In-Game Name)", placeholder="مثال: سعد السبيعي", max_length=50, required=True)
+    ingame_name = discord.ui.TextInput(label="اسمه في اللعبة (In-Game Name)", placeholder="مثال: Viora Rp ", max_length=50, required=True)
     notes = discord.ui.TextInput(label="ملاحظات الاعتماد (اختياري)", placeholder="تم التأكد من وجوده في اللعبة وتطابق بياناته", max_length=150, required=False)
 
     async def on_submit(self, interaction: discord.Interaction):
